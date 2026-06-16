@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Small Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="box"><img src="img/mole_pic2.png" alt=""></div>
+    </main>
+    <div class="setting">
+        <div id="time">
+            <p>Timer <span id="timer">0</span></p>
+            <p>Score <span id="score">0</span></p>
+        </div>
+        <div class="game-setting">
+            <div id="level">
+                <h5>Difficulty Level</h5>
+                <select id="select-level">
+                    <option value="">--Select Level--</option>
+                    <option value="100">Easy</option>
+                    <option value="500">Medium</option>
+                    <option value="1000">Hard</option>
+                </select>
+            </div>
+            <div id="duration">
+                <h5>Duration</h5>
+                <select id="select-duration">
+                    <option value="">--Select Duration--</option>
+                    <option value="10000">10s</option>
+                    <option value="20000">20s</option>
+                    <option value="30000">30s</option>
+                    <option value="40000">40s</option>
+                    <option value="50000">50s</option>
+                    <option value="60000">60s</option>
+                </select>
+            </div>
+            <div id="mole">
+                <h5>Select mole</h5>
+                <div class="mole-img">
+                    <img src="img/mole_pic.png" alt="">
+                    <img src="img/mole_pic2.png" alt="">
+                </div>
+            </div>
+            <button>Start</button>
+        </div>
+
+    </div>
+
+    <div id="overlay">
+        <h1 id="game-over">GAME OVER</h1>
+        <div class="btns">
+            <button id="restart">RESTART</button>
+            <button id="home">HOME</button>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
